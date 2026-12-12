@@ -22,11 +22,11 @@ Students already trade on campus through WhatsApp groups and word of mouth. It w
 - Payment is held by SideCash until the buyer has collected the item and confirmed.
 - Delivery is a meet-up on campus, and the buyer shows a code to collect.
 - Rentals always come with an agreement.
-- Sign up with Google or a school email, and add your school email to earn the Verified student badge.
+- Sign up with Google or any email (no school email needed) and confirm it with a code. The name you sign up with must match your bank account name.
 
 ### One university at a time
 
-When you create an account you choose your university. You only see posts, requests and people from that university, and only they can see yours. We are starting with **Fountain University**. Other universities will open later.
+When you create an account or log in you choose your university from a list of Nigerian universities. You only see posts, requests and people from that university, and only they can see yours. **Fountain University** is open first and every other university shows as "Coming soon". They will open one by one, and later SideCash will be open to all universities.
 
 ## Prices are cheap on purpose
 
