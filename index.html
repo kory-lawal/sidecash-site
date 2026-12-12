@@ -62,12 +62,15 @@ header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1
 h1.hero-h{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(44px,9vw,76px);line-height:1;letter-spacing:-2px}
 h1 .hl{background:#FF5A36;color:#1F1F1F;padding:0 14px;border-radius:14px;display:inline-block;transform:rotate(-1.5deg)}
 .sub{margin:0;font-size:21px;line-height:1.5;max-width:540px;color:var(--ink2)}
-form.wl{display:flex;flex-direction:column;gap:12px;max-width:540px}
+form.wl{display:flex;flex-direction:column;gap:10px;max-width:400px}
 form.wl label.t{font-size:14px;font-weight:700}
 .row{display:flex;gap:8px;flex-wrap:wrap}
-.email{flex:1 1 240px;height:58px;padding:0 18px;border-radius:16px;border:2px solid var(--ink);background:var(--surface);font-family:inherit;font-size:16px;color:var(--ink)}
-.fields{display:flex;flex-direction:column;gap:10px}
-.ta{height:auto;min-height:96px;padding:14px 18px;resize:vertical;line-height:1.4}
+.email{flex:1 1 200px;height:44px;padding:0 14px;border-radius:12px;border:2px solid var(--ink);background:var(--surface);font-family:inherit;font-size:16px;color:var(--ink);width:100%}
+.fields{display:flex;flex-direction:column;gap:8px}
+.fields .email{flex:none;height:44px}
+.fields .ta{height:auto;min-height:64px}
+.fields .btn{height:46px;font-size:16px;border-radius:12px;padding:0 20px}
+.ta{height:auto;min-height:64px;max-height:120px;padding:10px 14px;resize:none;line-height:1.35;font-size:15px}
 .chips{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .chips span{font-size:13px;color:var(--muted)}
 .chip{height:44px;padding:0 16px;border-radius:22px;font-size:14px;font-weight:700;border:2px solid var(--ink);background:transparent;color:var(--ink)}
@@ -243,7 +246,7 @@ footer a{text-decoration:underline}
         <div class="fields" style="margin-top:8px">
           <input class="email" id="name1" name="name" type="text" placeholder="Your name" autocomplete="name" maxlength="80" required>
           <input class="email" id="email1" name="email" type="email" placeholder="Your email" autocomplete="email" maxlength="120" required>
-          <textarea class="email ta" id="exp1" name="expectation" rows="3" maxlength="400" placeholder="What do you expect from SideCash?"></textarea>
+          <textarea class="email ta" id="exp1" name="expectation" rows="2" maxlength="400" placeholder="What do you expect from SideCash?"></textarea>
           <button class="btn" type="submit">Join the waitlist</button>
         </div>
         <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -458,10 +461,10 @@ footer a{text-decoration:underline}
     <p style="margin:0;font-size:19px;line-height:1.5;max-width:540px">Be among the first students to buy, rent and hire on SideCash.</p>
     <form class="wl" novalidate>
       <div class="js-form-body">
-        <div class="fields" style="max-width:460px;margin:0 auto">
+        <div class="fields" style="max-width:380px;margin:0 auto">
           <input class="email" id="name2" name="name" type="text" placeholder="Your name" autocomplete="name" maxlength="80" required aria-label="Your name">
           <input class="email" id="email2" name="email" type="email" placeholder="Your email" autocomplete="email" maxlength="120" required aria-label="Your email">
-          <textarea class="email ta" id="exp2" name="expectation" rows="3" maxlength="400" placeholder="What do you expect from SideCash?" aria-label="What do you expect from SideCash?"></textarea>
+          <textarea class="email ta" id="exp2" name="expectation" rows="2" maxlength="400" placeholder="What do you expect from SideCash?" aria-label="What do you expect from SideCash?"></textarea>
           <button class="btn" type="submit">Join the waitlist</button>
         </div>
         <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
